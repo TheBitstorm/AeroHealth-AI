@@ -262,11 +262,8 @@ SVM (Best Model)    → Severe
 
 ## 👨‍💻 Author
 
-**Harsh Raunchela **
-- GitHub: https://github.com/harsh-raunchela
-
-**Devansh Dangwal **
-- Github: https://github.com/Nickyyayy
+**Diya Mandal **
+- GitHub: https://github.com/TheBitstorm
 ---
 
 ## 📄 License
